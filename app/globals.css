@@ -1,26 +1,92 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* Premium Dark Mode Palette */
+  --background: #050505; /* Rich Black */
+  --foreground: #fafafa;
+
+  /* Glassmorphism Tokens */
+  --glass-bg: rgba(255, 255, 255, 0.02);
+  --glass-border: rgba(255, 255, 255, 0.02); /* Barely visible */
+  --glass-shine: rgba(255, 255, 255, 0.03);
+
+  /* Brand Colors */
+  --color-primary: #0df259; /* Neon Green */
+  --color-primary-dim: rgba(13, 242, 89, 0.1);
+  --color-accent: #00f0ff; /* Cyber Blue for accents */
+
+  --color-card-dark: #0a0a0b;
+  --color-border-dark: #1e1e22;
+
+  /* Noise Texture */
+  --noise-pattern: url("data:image/svg+xml,%3Csvg viewBox='0 0 400 400' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
+  --color-primary: var(--color-primary);
+  --color-card: var(--color-card-dark);
+  --color-border: var(--color-border-dark);
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-heading: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+
+  --shadow-neon: 0 0 15px rgba(13, 242, 89, 0.3), 0 0 40px rgba(13, 242, 89, 0.1);
+  --shadow-glass: 0 4px 30px rgba(0, 0, 0, 0.1);
+  --shadow-glow: 0 0 10px var(--color-primary);
+
+  --blur-xs: 2px;
+  --blur-game: 12px;
 }
 
 body {
-  background: var(--background);
+  background-color: var(--background);
+  background-image: var(--noise-pattern);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  letter-spacing: -0.02em;
+}
+
+/* Custom Range Slider - Premium Feel */
+input[type="range"] {
+  -webkit-appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  height: 20px;
+  width: 20px;
+  border-radius: 50%;
+  background: var(--color-primary);
+  box-shadow: 0 0 15px var(--color-primary);
+  margin-top: -8px;
+  transition: transform 0.1s ease;
+}
+
+input[type="range"]::-webkit-slider-thumb:hover {
+  transform: scale(1.1);
+}
+
+input[type="range"]::-webkit-slider-runnable-track {
+  width: 100%;
+  height: 4px;
+  border-radius: 2px;
+  background: #333;
+}
+
+input[type="range"]:focus {
+  outline: none;
 }
