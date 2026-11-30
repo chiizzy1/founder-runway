@@ -11,7 +11,7 @@ Enter three numbers: **cash in the bank**, **monthly recurring revenue (MRR)** a
 - **Runway:** how many months of cash are left, and the date cash reaches zero.
 - **Default Alive or Default Dead:** whether the company reaches profitability before the money runs out, using Paul Graham's test.
 - **Stress level:** healthy (more than 12 months), amber (6 to 12 months) or critical (6 months or less).
-- **A 12-month cash chart** that compares your current path with the scenario you are testing.
+- **A 14-month cash chart** that compares your current path with the scenario you are testing.
 - **Pro insights:** the extra MRR needed to break even, the burn-to-revenue ratio and the daily burn.
 
 ### Scenario modeling
