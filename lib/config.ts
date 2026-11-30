@@ -8,7 +8,7 @@ export const SITE_CONFIG = {
 
   // CTA Links
   bookingUrl: "https://cal.com/izzydevbuild/30min",
-  portfolioUrl: "https://izzydevbuilds.xyz/",
+  portfolioUrl: "https://izzydevbuilds.vercel.app/",
   twitterUrl: "https://x.com/izzydevbuilds",
 
   // Branding
