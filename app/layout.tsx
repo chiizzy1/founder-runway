@@ -25,7 +25,7 @@ export const metadata: Metadata = {
     "Chinwuba Israel",
     "MVP development",
   ],
-  authors: [{ name: "Chinwuba Israel", url: "https://izzydevbuilds.xyz" }],
+  authors: [{ name: "Chinwuba Israel", url: "https://izzydevbuilds.vercel.app" }],
   creator: "Chinwuba Israel",
   openGraph: {
     type: "website",
